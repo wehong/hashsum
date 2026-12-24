@@ -94,7 +94,7 @@ static char *str_cat(char *d, const char *s)
     return d;
 }
 
-#define VERSION "1.6"
+#define VERSION "1.7"
 #define BUF_SIZE (1024 * 1024)
 
 /* ======================= CRC32 (IEEE 802.3) ======================= */

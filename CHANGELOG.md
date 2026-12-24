@@ -1,7 +1,17 @@
 # 변경 이력
 
 이 문서는 hashsum 의 버전별 변경 사항을 기록합니다.
-Windows 버전(`hashsum.exe`)과 셸 스크립트 버전(`hashsum.sh`)은 같은 버전 번호를 씁니다.
+1.7 부터 모든 프로그램(명령줄 `hashsum.exe`, 셸 스크립트 `hashsum.sh`, GUI `hashsum-gui.exe`,
+웹 `hashsum.html`)이 같은 버전 번호를 씁니다.
+
+## 1.7 — 2026-12-25
+
+### 변경
+- 모든 프로그램의 버전을 1.7 로 통일. 기능 변경은 없음.
+  - 명령줄 `hashsum.exe`, 셸 스크립트 `hashsum.sh`: 1.6 → 1.7 (`-v` 로 확인)
+  - GUI `hashsum-gui.exe`: 1.0 → 1.7 (EXE 파일 속성의 버전 정보)
+  - 웹 `hashsum.html`: 1.0 → 1.7. 소스에 버전을 넣고, 독립 실행 페이지의 제목 옆에 표시.
+    임베드했을 때는 `<hash-sum>` 요소의 `version` 속성으로 확인
 
 ## hashsum-web 1.0 — 2026-12-15
 

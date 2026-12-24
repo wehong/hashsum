@@ -14,7 +14,7 @@
 # POSIX sh 문법만 사용 (Linux dash/bash, macOS sh/bash/zsh 에서 동작)
 # ----------------------------------------------------------------------
 
-VERSION="1.6"
+VERSION="1.7"
 PROG=$(basename "$0")
 
 usage() {
